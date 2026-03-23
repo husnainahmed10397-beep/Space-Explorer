@@ -1,0 +1,73 @@
+body {
+    font: 1em sans-serif;
+    background-color: aliceblue;
+    color: chocolate;
+}
+hi {
+    color: blue;
+}
+/* This is a comment in CSS. It will not be rendered on the page. */
+a {
+    color: red;
+    text-decoration: none;
+}
+
+a:hover {
+    color: green;
+    text-decoration: underline;
+}
+/*font-size: 20px;*/ /* This line is commented out and will not affect the font size. */
+
+/*Child selector example: This will style all <p> elements that are direct children of a <div> element. */
+ul > li {
+    font-weight: bold;
+}
+ /*Sibling selector example: This will style all <p> elements that are siblings of an <h2> element. */
+  h1 + p {
+    background-color: lightgray;
+    padding: 10px;
+    border-radius: 0cap;
+    color: darkturquoise;
+}
+/*hover Psuedo-class example: This will change the background color of a <button> element when the user hovers over it. */
+
+ul li:hover {
+    color: lightyellow;
+}
+
+/*nth-child selector example: This will style every even <li> element in a list. */
+ul li:nth-child(even) {
+    background-color: lightblue;
+}
+
+/*not selector example: This will style all <p> elements that do not have the class "highlight". */
+/*Except for the <p> element with the class "highlight", all other <p> elements will have a light pink background. */
+p:not(.highlight) {
+    text-decoration: underline;
+}
+
+/*before pseudo-element example: This will insert content before every <h2> element. */
+/*use window.onload to ensure that the DOM is fully loaded before applying the styles. */
+ul li::before {
+    content: "🚀 ";
+    color: orange;
+}
+
+/*after pseudo-element example: This will insert content after every <h2> element. */
+a::after {
+    content: " (🌈)";
+    font-size: 0.8em;
+    color: gray;
+}
+
+/*first letter pseudo-element example: This will style the first letter of every <p> element. */
+p::first-letter {
+    font-size: 2em;
+    color: purple;
+}
+
+/*first line pseudo-element example: This will style the first line of every <p> element. */
+p::first-line {
+    font-weight: bold;
+    color: teal;
+}
